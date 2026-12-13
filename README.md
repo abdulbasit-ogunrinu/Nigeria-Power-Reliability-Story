@@ -2,7 +2,7 @@
 
 **Themes:** Energy Analytics · Public Policy Research · Cost-of-Living & Business Analytics
 
-> **Status:** Research analysis complete — data acquisition, reproducible pipeline, full report and a single-page KPI dashboard ([`dashboard/dashboard.html`](dashboard/dashboard.html)). Every chart and number below is generated from real public data or published report tables; provenance is documented in [`data/raw/manifest.csv`](data/raw/manifest.csv).
+> **Status:** Research analysis complete — data acquisition, reproducible pipeline, full report and a single-page KPI dashboard ([live dashboard](https://abdulbasit-ogunrinu.github.io/Nigeria-Power-Reliability-Story/) · [source](dashboard/dashboard.html)). Every chart and number below is generated from real public data or published report tables; provenance is documented in [`data/raw/manifest.csv`](data/raw/manifest.csv).
 
 ## Project at a glance
 
@@ -305,6 +305,8 @@ Nigeria's access rate is below most peers and its rural access rate (23.5%) is t
 ---
 
 ## Single-page dashboard
+
+**Live:** <https://abdulbasit-ogunrinu.github.io/Nigeria-Power-Reliability-Story/>
 
 [`dashboard/dashboard.html`](dashboard/dashboard.html) is a self-contained KPI snapshot for quick reading. It has **24 headline KPIs** in six groups — access and connection, reliability, household cost, power system, mini-grid infrastructure and business exposure — plus an urban–rural access comparison and a nine-state snapshot table.
 
