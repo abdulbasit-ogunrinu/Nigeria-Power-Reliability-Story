@@ -3,3 +3,6 @@
 *.png binary
 *.woff2 binary
 *.pdf binary
+
+# Generated analysis output: keep it out of GitHub's language statistics
+dashboard/dashboard.html linguist-generated=true
