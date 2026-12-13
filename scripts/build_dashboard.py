@@ -3,6 +3,9 @@
 Reads the cleaned tables in ``data/processed`` and writes ``dashboard/dashboard.html``.
 The page is self-contained: Montserrat is embedded from ``dashboard/fonts`` and
 there are no external requests, so it opens and prints offline.
+
+The generated HTML is committed for GitHub Pages but marked ``linguist-generated``
+in ``.gitattributes`` so it does not dominate the repository language statistics.
 """
 
 from __future__ import annotations
